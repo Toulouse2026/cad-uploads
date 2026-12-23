@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAD Uploads</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>CAD Uploads</h1>
+<p>CAD Uploads is a personal tool that copies CAD files from its owner's computer to a folder in the owner's own Google Drive. One person uses it. It is not a product or a public service, and there is nothing here to sign up for.</p>
+<h2>What it does</h2>
+<ul>
+<li>Lists the project folders inside one CAD folder in Google Drive.</li>
+<li>Creates a project folder there when asked.</li>
+<li>Uploads chosen files, then compares checksums to confirm that each copy is correct.</li>
+</ul>
+<p>It only adds files. It does not overwrite, move or delete anything in Drive.</p>
+<h2>Why it asks for Google Drive access</h2>
+<p>The tool runs <a href="https://rclone.org/">rclone</a>, an open source file copying program, on the owner's computer. It needs Drive access to find the CAD folder and to upload files into it.</p>
+<h2>Privacy</h2>
+<p>Read the <a href="privacy.html">privacy policy</a>.</p>
+</body>
+</html>
